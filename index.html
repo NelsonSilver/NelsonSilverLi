@@ -1,9 +1,197 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My Website</title>
-  </head>
-  <body>
-    <h1>Welcome to my website!</h1>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nelson Silver Li Wejja</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4ff;
+      color: #1a1a2e;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a3a8f, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 50px 20px 40px;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid white;
+      background: #93c5fd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 48px;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p.tagline {
+      font-size: 1rem;
+      opacity: 0.85;
+      font-style: italic;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      margin-top: 12px;
+    }
+
+    section {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08);
+      border-left: 5px solid #2563eb;
+    }
+
+    .card h2 {
+      color: #1a3a8f;
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card p {
+      line-height: 1.8;
+      color: #334155;
+      font-size: 0.97rem;
+    }
+
+    .highlight {
+      background: #eff6ff;
+      border-left: 5px solid #3b82f6;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: #1e40af;
+      font-weight: 500;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.95rem;
+      color: #334155;
+    }
+
+    .contact-item:last-child { border-bottom: none; }
+
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .icon-email { background: #dbeafe; }
+    .icon-whatsapp { background: #dcfce7; }
+
+    .contact-item a {
+      color: #2563eb;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #94a3b8;
+      font-size: 0.85rem;
+    }
+
+    footer span {
+      color: #2563eb;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="profile-img">🧠</div>
+    <h1>Nelson Silver Li Wejja</h1>
+    <p class="tagline">AI Researcher · Founder of Neo Corporation</p>
+    <div class="badge">🇺🇬 Uganda · Form 3</div>
+  </header>
+
+  <section>
+
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I'm Nelson Silver Li Wejja, a self-taught AI researcher from Uganda, currently in Form 3. 
+        I designed and built <strong>HCASFE-Net</strong> — a novel neural architecture combining 
+        hierarchical temporal processing, causal discovery, associative memory, and free energy 
+        minimisation — entirely from scratch, running on a phone.
+      </p>
+      <div class="highlight">
+        💡 The architecture demonstrates properties that flat models structurally cannot replicate: 
+        long-range memory, surprise detection, and causal regime fingerprinting.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>My Mission</h2>
+      <p>
+        I'm not waiting to finish school to start doing real work. I'm building 
+        <strong>Neo Corporation</strong> — starting from Uganda, with the goal of scaling this 
+        research onto proper hardware, publishing it, and pushing AI architecture forward.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <div class="contact-item">
+        <div class="contact-icon icon-email">📧</div>
+        <a href="mailto:nampalamaria0@gmail.com">nampalamaria0@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon icon-whatsapp">💬</div>
+        <a href="https://wa.me/256756080636">+256 756 080 636 (WhatsApp)</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 <span>Nelson Silver Li Wejja</span> · Neo Corporation
+  </footer>
+
+</body>
 </html>
